@@ -1,15 +1,73 @@
-# TP 9 – Navigation Drawer & Fragments (Android Java)
-## Objectifs du TP
+# 📱 TP – Navigation Drawer & Fragments (Android Java)
 
-Ce TP a pour but de t’initier à la création d’une application Android modulable et multi-vues en utilisant :
 
-Le Navigation Drawer comme modèle de navigation principal
+## Description Générale du TP
 
-La gestion dynamique des Fragments
+Dans ce TP, tu vas créer une **application Android contenant plusieurs écrans**, chacun représenté par un *Fragment*, et accessibles via un **menu latéral (Navigation Drawer)**.
 
-Le FragmentManager et le cycle de vie des fragments
+L’objectif est de reproduire le comportement standard des applications modernes :
+un menu coulissant permettant de naviguer d’un écran à l’autre sans recréer toute l’activité, simplement en remplaçant les fragments.
 
-La personnalisation du menu, des titres et des icônes
+---
 
-La séparation logique des interfaces pour une application plus propre et évolutive
+##  Contenu attendu
+
+### 1. **Structure du TP**
+
+```
+app/
+ ├── java/
+ │    ├── MainActivity.java
+ │    ├── fragments/
+ │    │     ├── HomeFragment.java
+ │    │     ├── GalleryFragment.java
+ │    │     └── SettingsFragment.java
+ │  
+ ├── res/
+ │    ├── layout/
+ │    │     ├── activity_main.xml
+ │    │     ├── app_bar_main.xml
+ │    │     ├── content_main.xml
+ │    │     ├── nav_header_main.xml
+ │    │     └── fragments XML…
+ │    ├── menu/
+ │    │     └── activity_main_drawer.xml
+ │    ├── drawable/
+ │    │     └── icônes du menu
+ │  
+ └── AndroidManifest.xml
+```
+
+---
+
+##   Étapes du TP
+
+###  Étape 1 : Création du projet avec Navigation Drawer Template
+
+Android Studio propose un template prêt-à-l’emploi. Tu vas l’utiliser comme base.
+
+###  Étape 2 : Création de nouveaux Fragments
+
+Chaque fragment représente un écran différent.
+
+###  Étape 3 : Gestion du menu latéral
+
+Tu modifieras :
+
+* le XML du menu
+* les icônes
+* les titres
+
+###  Étape 4 : Manipulation du FragmentManager
+
+Au clic sur un item du menu, tu devras :
+
+```java
+getSupportFragmentManager()
+    .beginTransaction()
+    .replace(R.id.fragment_container, new HomeFragment())
+    .commit();
+```
+
+###  Étape 5 : Mise à jour du titre dans la Toolbar
 
