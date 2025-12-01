@@ -1,4 +1,4 @@
-# 📱 TP – Navigation Drawer & Fragments (Android Java)
+#  TP – Navigation Drawer & Fragments (Android Java)
 
 
 ## Description Générale du TP
@@ -69,5 +69,13 @@ getSupportFragmentManager()
     .commit();
 ```
 
-###  Étape 5 : Mise à jour du titre dans la Toolbar
+
+
+
+https://github.com/user-attachments/assets/6e59fafa-d9ef-4747-9b03-e4db46e4686e
+
+
+
+
+
 
